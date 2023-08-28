@@ -3,6 +3,7 @@
 
 <ul style="font-size: 0.8em;">
   <li><a href="">소개</a></li>
+  <li><a href="">멤버</a></li>
 </ul>
 
 <hr>
