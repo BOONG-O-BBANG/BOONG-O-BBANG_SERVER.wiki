@@ -5,7 +5,7 @@
   <li><a href="">소개</a></li>
 </ul>
 
-<br><hr><br>
+<hr>
 
 <h3> 📅기획📅 </h3>   
 
@@ -14,7 +14,7 @@
   <li><a href="">기획</a></li>
 </ul>
 
-<br><hr><br>
+<hr>
 
 <h3> 📄컨벤션📄 </h3>   
 
@@ -24,7 +24,7 @@
   <li><a href="">이슈 컨벤션</a></li>
 </ul>
 
-<br><hr><br>
+<hr>
 
 <h3> 💻개발일지💻 </h3>   
 
@@ -55,8 +55,8 @@
   </ul>
 </details>
 
-<br><hr><br>
+<hr>
 
 <h3> 🎈etc.🎈 </h3> 
 
-<br><hr><br>
+<hr>
