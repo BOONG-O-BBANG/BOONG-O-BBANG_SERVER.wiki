@@ -1,5 +1,3 @@
-<br>
-
 <h1> 🐟 붕어빵 </h1>   
 
 <ul style="font-size: 0.8em;">
