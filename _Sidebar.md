@@ -10,18 +10,20 @@
 
 <h3> 📅기획📅 </h3>   
 
-<a href="">프로젝트일정</a> <br>
-<a href="">MySQL과 DynamoDB</a> <br>
-<a href="">NGINX vs ELB</a> <br>
-<a href="">Spring Boot version 설정</a> <br>
-<a href="">application.yml active 관리</a> <br>
-<a href="">branch 전략</a> <br>
-<a href="">pakage 구조</a> <br>
-<a href="">DTO 명세</a> <br>
-<a href="">Entity Id : String vs Long</a> <br>
-<a href="">S3 bucket : 이미지 관리</a> <br>
-<a href="">yaml 파일 관리 : Sub Module</a> <br>
-<a href="">[알고리즘] 추천알고리즘</a> <br>
+<ul style="font-size: 0.8em;">
+  <li><a href="">프로젝트일정</a></li>
+  <li><a href="">MySQL과 DynamoDB</a></li>
+  <li><a href="">NGINX vs ELB</a></li>
+  <li><a href="">Spring Boot version 설정</a></li>
+  <li><a href="">application.yml active 관리</a></li>
+  <li><a href="">branch 전략</a></li>
+  <li><a href="">pakage 구조</a></li>
+  <li><a href="">DTO 명세</a></li>
+  <li><a href="">Entity Id : String vs Long</a></li>
+  <li><a href="">S3 bucket : 이미지 관리</a></li>
+  <li><a href="">yaml 파일 관리 : Sub Module</a></li>
+  <li><a href="">[알고리즘] 추천알고리즘</a></li>
+</ul>
 
 <hr>
 
@@ -37,6 +39,15 @@
 
 <h3> 💻개발일지💻 </h3>   
 
-<a href="">LocalDate / LocalDateTime을 사용해야 하는 이유</a> <br>
-<a href="">ㅁ</a> <br>
-<a href="">ㅁ</a> <
+<ul style="font-size: 0.8em;">
+  <li><a href="">LocalDate / LocalDateTime을 사용해야 하는 이유</a></li>
+  <li><a href="">ㅁ</a></li>
+  <li><a href="">ㅁ</a></li>
+  <li><a href="">ㅁ</a></li>
+</ul>
+
+<hr>
+
+<h3> 🎈etc.🎈 </h3> 
+
+<hr>
