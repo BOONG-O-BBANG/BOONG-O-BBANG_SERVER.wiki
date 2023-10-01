@@ -2,7 +2,7 @@
 <h3> 🐟붕어빵🍞 </h3>   
 
 <ul style="font-size: 0.8em;">
-  <li><a href="">소개</a></li>
+  <li><a href="https://github.com/BOONG-O-BBANG/BOONG-O-BBANG_SERVER/blob/develop/README.md">소개</a></li>
   <li><a href="https://github.com/BOONG-O-BBANG/BOONG-O-BBANG_SERVER/wiki/%EB%A9%A4%EB%B2%84">멤버</a></li>
 </ul>
 
