@@ -17,7 +17,7 @@
   <li><a href="">Spring Boot version 설정</a></li>
   <li><a href="">application.yml active 관리</a></li>
   <li><a href="">branch 전략</a></li>
-  <li><a href="">pakage 구조</a></li>
+  <li><a href="https://github.com/BOONG-O-BBANG/BOONG-O-BBANG_SERVER/wiki/%ED%8C%A8%ED%82%A4%EC%A7%95-%EA%B5%AC%EC%A1%B0">pakage 구조</a></li>
   <li><a href="">DTO 명세</a></li>
   <li><a href="">Entity Id : String vs Long</a></li>
   <li><a href="">S3 bucket : 이미지 관리</a></li>
