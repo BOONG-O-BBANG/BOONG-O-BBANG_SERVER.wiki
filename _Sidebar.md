@@ -1,6 +1,6 @@
 <br>
 
-<h1> 🐟붕어빵🍞 </h1>   
+<h1> 🐟 붕어빵 </h1>   
 
 <ul style="font-size: 0.8em;">
   <li><a href="https://github.com/BOONG-O-BBANG/BOONG-O-BBANG_SERVER/blob/develop/README.md">소개</a></li>
@@ -9,7 +9,7 @@
 
 <br>
 
-<h1> 📅기획📅 </h1>   
+<h1> 📅 기획 </h1>   
 
 <ul style="font-size: 0.8em;">
   <li><a href="">프로젝트일정</a></li>
@@ -28,7 +28,7 @@
 
 <br>
 
-<h1> 📄컨벤션📄 </h1>   
+<h1> 📄 컨벤션 </h1>   
 
 <ul style="font-size: 0.8em;">
   <li><a href="">커밋 컨벤션</a></li>
@@ -38,7 +38,7 @@
 
 <br>
 
-<h1> 💻개발일지💻 </h1>   
+<h1> 💻 개발일지 </h1>   
 
 <ul style="font-size: 0.8em;">
   <li><a href="">LocalDate / LocalDateTime을 사용해야 하는 이유</a></li>
@@ -49,6 +49,6 @@
 
 <br>
 
-<h1> 🎈etc.🎈 </h1> 
+<h1> 🎈 etc. </h1> 
 
 <br>
