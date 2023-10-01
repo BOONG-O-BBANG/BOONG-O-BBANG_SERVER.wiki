@@ -3,7 +3,7 @@
 
 <ul style="font-size: 0.8em;">
   <li><a href="">소개</a></li>
-  <li><a href="">멤버</a></li>
+  <li><a href="https://github.com/BOONG-O-BBANG/BOONG-O-BBANG_SERVER/wiki/%EB%A9%A4%EB%B2%84">멤버</a></li>
 </ul>
 
 <hr>
